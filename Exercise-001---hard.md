@@ -36,5 +36,5 @@ Es una lista que tiene un botón el cual dispara un evento para poder hacer uso 
 * nombre
 
 # Validaciones importantes a considerar
-Si el `precio` no esta definido entonces no mostrar ese departamento.
-Si el `rent` no esta definido entonces no muestra el campo de renta.
+* Si el `precio` no esta definido entonces no mostrar ese departamento.
+* Si el `rent` no esta definido entonces no muestra el campo de renta.
